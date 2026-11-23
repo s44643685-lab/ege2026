@@ -10,4 +10,13 @@ def convert(num, sys):
     return res[::-1]
 
 a = convert(471,20)
-print(a)
+# print(a)
+
+r = "6593"
+s = 0
+for i in r:
+    s += int(i)
+print(s)
+
+s1 = sum(map(int, r))
+print(s1)

@@ -5,6 +5,7 @@ def convert(num, sys):
         res += printable[num % sys]
         num //= sys
     return res[::-1]
+
 ans = []
 for N in range(1, 10000):
     R = convert(N, 3)
@@ -12,9 +13,9 @@ for N in range(1, 10000):
     if N % 3 == 0:
         R = R + R[-2:]
     else:
-        n = R.count("1") + R.count("2") * 2
+        n = (R.count("1") + R.count("2") * 2) * 2
         R = R + convert(n, 3)
     R = int(R, 3)
-    if R > 520 and R % 2 == 0:
+    if R > 520 and R % 2 != 0:
         ans.append(R)
 print(min(ans))

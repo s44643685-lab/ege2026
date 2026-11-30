@@ -8,12 +8,12 @@ def convert(num, sys):
 ans = []
 for N in range(1, 10000):
     R = convert(N, 4)
-    n = R.count("1") + R.count("2") + R.count("3") * 2
+    n = R.count("1") + R.count("2") * 2 + R.count("3") * 3
     if n % 2 == 0:
         R = R + R[-2:]
     else:
         R = "2" + R + "0"
-        R = int(R, 4)
-        if R > 120:
-            ans.append(N)
+    R = int(R, 4)
+    if R > 120 and R % 2 == 0:
+        ans.append(R)
 print(min(ans))

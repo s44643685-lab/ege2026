@@ -7,4 +7,9 @@ def convert(num, sys):
         num //= sys
     return res[::-1]
 num = convert(num, 36)
-if num % 2 == 0:
+cnt = 0
+for i in num:
+    i = int(i, 36)
+    if i % 2 == 0:
+        cnt += 1
+print(cnt)

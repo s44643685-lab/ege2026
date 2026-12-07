@@ -5,6 +5,7 @@ def convert(num, sys):
     while num:
         res += printable[num % sys]
         num //= sys
-    return res [::-1]
+    return res[::-1]
 num = convert(num, 14)
-print(num.count("с"))
+print(num)
+print(num.count("c"))

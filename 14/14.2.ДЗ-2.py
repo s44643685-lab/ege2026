@@ -5,6 +5,7 @@ def convert(num, sys):
         res += printable[num % sys]
         num //= sys
     return res[::-1]
+
 for x in printable[:16]:
     num1 = int(f"11{x}73", 16)
     num2 = int(f"94662{x}53{x}", 16)

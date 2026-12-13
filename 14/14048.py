@@ -5,7 +5,15 @@ def convert(num, sys):
     while num:
         res += printable[num % sys]
         num //= sys
-    return res [::-1]
+    return res[::-1]
 num = convert(num, 27)
-if num > 9:
-    print(num.count("b"))
+print(num)
+
+
+p = 0
+for i in num:
+    i = int(i, 27)
+    if i > 9:
+        p += 1
+print(p)
+
